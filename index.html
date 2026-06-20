@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Робототехника: путь к олимпиаде</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="На первый экран">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42" role="img">
+            <path d="M8 28c6-9 14 4 20-6 2-4 1-8 6-12" />
+            <circle cx="8" cy="28" r="4" />
+            <circle cx="22" cy="24" r="4" />
+            <circle cx="34" cy="10" r="4" />
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>Путь к олимпиаде</strong>
+          <small>учебно-методическое сопровождение</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Навигация по сайту">
+        <a href="#about">О продукте</a>
+        <a href="#route">Маршрут</a>
+        <a href="#teacher">Для педагога</a>
+        <a href="#materials">Материалы</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Учебно-методическое сопровождение</p>
+          <h1>Робототехника: путь к олимпиаде</h1>
+          <p class="lead">Материалы для развития конструкторских умений у детей 8 лет в условиях дополнительного образования.</p>
+          <p class="author">Автор: Шафигуллина Р. Р.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#route">Посмотреть маршрут</a>
+            <a class="btn secondary" href="assets/product.pdf" target="_blank" rel="noreferrer">Скачать продукт</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Маршрут из 8 станций">
+          <div class="visual-card">
+            <div class="route-map">
+              <svg viewBox="0 0 520 440" role="img" aria-label="Визуальный маршрут к олимпиаде">
+                <path class="map-path" d="M70 370 C130 330, 205 360, 245 304 S305 228, 240 196 S120 154, 180 106 S335 96, 420 46" />
+                <g class="map-dot active" transform="translate(70 370)"><circle r="23" /><text y="7">1</text></g>
+                <g class="map-dot" transform="translate(154 338)"><circle r="20" /><text y="7">2</text></g>
+                <g class="map-dot" transform="translate(245 304)"><circle r="20" /><text y="7">3</text></g>
+                <g class="map-dot" transform="translate(274 240)"><circle r="20" /><text y="7">4</text></g>
+                <g class="map-dot" transform="translate(240 196)"><circle r="20" /><text y="7">5</text></g>
+                <g class="map-dot" transform="translate(142 158)"><circle r="20" /><text y="7">6</text></g>
+                <g class="map-dot" transform="translate(180 106)"><circle r="20" /><text y="7">7</text></g>
+                <g class="map-dot finish" transform="translate(420 46)"><circle r="25" /><text y="8">8</text></g>
+              </svg>
+              <div class="mini-icon gear" aria-hidden="true"></div>
+              <div class="mini-icon cup" aria-hidden="true"></div>
+              <div class="mini-icon bot" aria-hidden="true"></div>
+            </div>
+            <div class="visual-caption">
+              <strong>8 станций</strong>
+              <span>от анализа деталей до представления проекта</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">О продукте</p>
+          <h2>Сайт показывает сопровождение как готовый образовательный маршрут</h2>
+        </div>
+        <div class="about-grid reveal">
+          <article>
+            <h3>Для кого</h3>
+            <p>Для педагогов дополнительного образования, которые проводят занятия по робототехнике с детьми 8 лет.</p>
+          </article>
+          <article>
+            <h3>Для чего</h3>
+            <p>Чтобы развивать конструкторские умения через практические задания, анализ моделей, проверку результата и объяснение решения.</p>
+          </article>
+          <article>
+            <h3>Как устроено</h3>
+            <p>Материалы собраны в маршрут подготовки к олимпиадным заданиям и связаны с работой на образовательном наборе WeDo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section pale" id="inside">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Структура</p>
+          <h2>Что входит в сопровождение</h2>
+        </div>
+        <div class="accordion-grid reveal" id="accordion"></div>
+      </section>
+
+      <section class="section route-section" id="route">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Интерактивный маршрут</p>
+          <h2>8 станций олимпиадной подготовки</h2>
+        </div>
+
+        <div class="station-shell reveal">
+          <div class="station-selector" id="stationSelector" aria-label="Выбор станции"></div>
+          <article class="station-card" id="stationCard"></article>
+        </div>
+      </section>
+
+      <section class="section pale" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Результат</p>
+          <h2>Какие умения развиваются</h2>
+        </div>
+        <div class="skills-grid reveal">
+          <article>
+            <span>01</span>
+            <h3>Аналитические</h3>
+            <p>Понимание условия, выделение признаков, анализ изображения, модели, схемы или программы.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Технологические</h3>
+            <p>Подбор деталей, соединение элементов, выполнение действий с моделью.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Проверочные</h3>
+            <p>Сравнение результата с условием, поиск ошибки, выбор способа исправления.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Рефлексивные</h3>
+            <p>Объяснение решения, фиксация трудности, оценка результата.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section teacher" id="teacher">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Для педагога</p>
+          <h2>Условия реализации</h2>
+        </div>
+        <div class="teacher-layout reveal">
+          <div class="teacher-list">
+            <div><strong>Возраст обучающихся</strong><span>8 лет</span></div>
+            <div><strong>Форма работы</strong><span>Индивидуально, в паре или малой группе</span></div>
+            <div><strong>Оборудование</strong><span>WeDo, устройство с ПО, рабочие материалы, карандаш</span></div>
+            <div><strong>Роль педагога</strong><span>Организует работу, задает вопросы, помогает проверить результат и фиксирует продвижение ребенка</span></div>
+          </div>
+          <aside class="teacher-note">
+            <h3>Педагогический акцент</h3>
+            <p>Готовый ответ не заменяет самостоятельное действие обучающегося. Поддержка педагога помогает ребенку прийти к решению и объяснить его.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section practical">
+        <div class="practical-card reveal">
+          <p class="eyebrow">Практическая значимость</p>
+          <h2>Материалы можно использовать на занятиях по робототехнике</h2>
+          <p>Продукт помогает организовать практическую работу с образовательными наборами WeDo, подготовить детей к заданиям олимпиадного типа и наблюдать за развитием конструкторских умений.</p>
+        </div>
+      </section>
+
+      <section class="section pale" id="materials">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Материалы</p>
+          <h2>Открыть продукт и рабочие листы</h2>
+        </div>
+        <div class="materials-grid reveal">
+          <a class="material-link" href="assets/product.pdf" target="_blank" rel="noreferrer">
+            <span>PDF</span>
+            <strong>Открыть продукт</strong>
+            <small>Полная версия сопровождения</small>
+          </a>
+          <button class="material-link" type="button" data-open-station="1">
+            <span>8</span>
+            <strong>Рабочие материалы</strong>
+            <small>Страницы станций маршрута</small>
+          </button>
+          <button class="material-link" type="button" data-open-observation>
+            <span>КН</span>
+            <strong>Карта наблюдения</strong>
+            <small>Фиксация результата педагогом</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="final-cta section-band">
+        <div class="reveal">
+          <h2>Готовый маршрут для занятий по робототехнике</h2>
+          <p>Материалы помогают ребенку не просто собрать модель, а понять условие, проверить результат, найти ошибку и объяснить свое решение.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="assets/product.pdf" target="_blank" rel="noreferrer">Скачать продукт</a>
+            <a class="btn secondary" href="#route">Открыть рабочие материалы</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div>
+          <a class="footer-brand" href="#top">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 42 42" role="img">
+                <path d="M8 28c6-9 14 4 20-6 2-4 1-8 6-12" />
+                <circle cx="8" cy="28" r="4" />
+                <circle cx="22" cy="24" r="4" />
+                <circle cx="34" cy="10" r="4" />
+              </svg>
+            </span>
+            <span class="brand-copy">
+              <strong>Робототехника: путь к олимпиаде</strong>
+              <small>учебно-методическое сопровождение</small>
+            </span>
+          </a>
+          <p>Учебно-методическое сопровождение для развития конструкторских умений у детей 8 лет.</p>
+        </div>
+        <address class="footer-contacts">
+          <a href="mailto:example@mail.ru">example@mail.ru</a>
+          <a href="tel:+79000000000">+7 (900) 000-00-00</a>
+          <a href="https://t.me/example" target="_blank" rel="noreferrer">Telegram</a>
+          <a href="https://vk.com/example" target="_blank" rel="noreferrer">ВКонтакте</a>
+        </address>
+      </div>
+      <div class="footer-bottom">
+        <span>Екатеринбург, 2026</span>
+        <a href="#materials">Материалы продукта</a>
+      </div>
+    </footer>
+
+    <div class="modal" id="sheetModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Рабочий лист станции">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" data-close-modal aria-label="Закрыть">×</button>
+        <div class="modal-copy">
+          <p class="eyebrow" id="modalEyebrow">Рабочий лист</p>
+          <h2 id="modalTitle">Станция</h2>
+        </div>
+        <img id="modalImage" src="" alt="" />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
